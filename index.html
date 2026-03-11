@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Crash Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="game-card">
+      <h1>Crash Game</h1>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="label">Balance</span>
+          <span id="balance" class="value">$1000.00</span>
+        </div>
+        <div class="stat">
+          <span class="label">Current Multiplier</span>
+          <span id="multiplier" class="value multiplier">1.00x</span>
+        </div>
+        <div class="stat">
+          <span class="label">Status</span>
+          <span id="status" class="value">Waiting for next round...</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label for="bet">Bet Amount ($)</label>
+        <input id="bet" type="number" min="1" step="1" value="50" />
+
+        <div class="buttons">
+          <button id="startBtn">Place Bet</button>
+          <button id="cashoutBtn" disabled>Cash Out</button>
+        </div>
+      </div>
+
+      <div class="result-box">
+        <p id="result">Place a bet to start.</p>
+      </div>
+    </section>
+
+    <section class="rules-card">
+      <h2>Game Rules</h2>
+      <ol>
+        <li>Enter a bet am
+          ount and click <strong>Place Bet</strong>.</li>
+        <li>The multiplier starts at <strong>1.00x</strong> and climbs upward.</li>
+        <li>Click <strong>Cash Out</strong> before the game crashes to win: <strong>bet × current multiplier</strong>.</li>
+        <li>If the crash happens before you cash out, you lose your bet.</li>
+        <li>Each round has a random crash point.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
